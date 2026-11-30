@@ -39,6 +39,6 @@ Ces données sont en version bêta et en amélioration continue ! Plusieurs trav
 
 # Participer à ces travaux
 
--   Actualités des travaux sur la donnée nationale [https://github.com/IGNF/obligations-legales-debroussaillement](https://github.com/IGNF/obligations-legales-debroussaillement](https://github.com/IGNF/obligations-legales-debroussaillement/blob/main/actualites.md))
+-   [Actualités des travaux sur la donnée nationale](https://github.com/IGNF/obligations-legales-debroussaillement/blob/main/actualites.md)
 -   Participer aux travaux du GT CNIG [https://cnig.gouv.fr/gt-obligations-legales-de-debroussaillement-old-a30231.html](https://cnig.gouv.fr/gt-obligations-legales-de-debroussaillement-old-a30231.html) => des ateliers de travail sont à venir ces prochaines semaines et prochaine plénière le 4 février. Inscrivez-vous à la newsletter pour suivre les travaux du GT !
 -   Participer à l'investigation OLD de la Fabrique [fabrique-de-la-donnee-territoriale@ign.fr](mailto:fabrique-de-la-donnee-territoriale@ign.fr "mailto:fabrique-de-la-donnee-territoriale@ign.fr") => un comité de fin d'investigation à venir en début d'année.
